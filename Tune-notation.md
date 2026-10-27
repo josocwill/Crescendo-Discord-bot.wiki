@@ -69,7 +69,7 @@ To have more than one note in a polyphony, use parentheses (`(` and `)`) to grou
 > `/tune (F F E E D D C) | (A' A' G G F F E) | (C' B' B' A' A' G G) | (E' G' D' C' C' B' C' D' E') F` will play *[F A' C' E'] [F A' B' G'] [E G B' D'] [E G A' C'] [D F A' C'] [D F G B'] [C E G C'] [D'] [E'] [F']*
 
 # Modifiers
-Modifiers alter the sound of the tune and can be added to a note, group of notes or to all notes following a certain point.
+Modifiers alter the sound of the tune and can be added to a note or to all notes following a certain point.
 
 ## Adding a modifier
 ### To a note
@@ -78,12 +78,6 @@ To add a modifier to a note, you must type the note followed by the modifier nam
 > 📖 **Example**\
 > `/tune Cg0.5 C`\
 > `g` stands for **gain**, so this will play a *C* note at half the volume, followed by another *C* note at full volume.
-
-### To a group
-Pretty much the same as adding it to a note, but after a group to affect all of it.
-
-> 📖 **Example** \
-> `/tune C D E F (G A' B' C')g0.5` will play a C Major scale, the first half at full volume, and the second half at half the volume.
 
 ### To all notes following a certain point
 By writing the modifier by itself, all notes following it will have it applied.
@@ -99,4 +93,4 @@ If you are tired of the sine wave, you can change the wave type by using the wav
 If after this modifier you add a number, instead of muting all wave types but the selected one, it will set the volume of the selected wave to the desired amount (i. e. `ws1 wq0.4` will set the volume of the sine wave to 1 and the volume of the square wave to 0.4). Defaults to `ws1 wh0 wq0 wt0`.
 
 ## Tempo (`t`)
-Changes the tempo of the following notes or group. Defaults to the value given to the `bpm` argument. If unspecified, defaults to `120 BPM`
+Changes the tempo of the following notes. Defaults to the value given to the `bpm` argument. If unspecified, defaults to `120 BPM`
