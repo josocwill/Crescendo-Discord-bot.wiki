@@ -29,21 +29,21 @@ You can get higher or lower octaves by appending «'» for higher octaves or «,
 
 > 📖 **Example**\
 > `/tune C, D, E, F, G, A B C D E F G A' B' C'`\
-> TODO Add file (This plays two **C major** scales)
+>  [Output](https://github.com/user-attachments/files/34208524/result.wav) (This plays two **C major** scales)
 
 Flats and sharps can be added with `b` for flats and `#` or `s` for sharps. This is stackable too.
 
 > 📖 **Example**\
-> `/tune C D Ds F G Ab Cb C'`\
-> TODO Add file (This plays a **C harmonic** scale)\
+> `/tune C D Ds F G A'b C'b C'`\
+> [Output](https://github.com/user-attachments/files/34208671/result.2.wav) (This plays a **C harmonic** scale)\
 > `/tune C Css Csss Csssss Csssssss Cssssssss Csssssssssss Cssssssssssss`\
 > This plays exactly the same
 
 If you are picky, you can even choose the exact frequency in Hz of the notes, by typing a lowercase `f` followed by the frequency (you can still add flats, sharps and octaves to frequencies, too).
 
 > 📖 **Example**\
-> `/tune tune:f739.9 f554.4 f739.9 f554.4 f739.9 f554.4 f739.9 f554.4 f739.9 f554.4 f739.9 f554.4 bpm:220`\
-> TODO Add file (This plays the first three beats of *Fallen Down* by **Toby Fox**)
+> `/tune f739.9 f554.4 f739.9 f554.4 f739.9 f554.4 f739.9 f554.4 f739.9 f554.4 f739.9 f554.4 bpm:220`\
+> [Output](https://github.com/user-attachments/files/34208702/result.3.wav) (This plays the first three beats of *Fallen Down* by **Toby Fox**)
 
 ## Rests
 You can add one beat rests by writing an uppercase `R` anywhere.
@@ -52,8 +52,8 @@ You can add one beat rests by writing an uppercase `R` anywhere.
 The length of a note or rest can be specified by writing the amount of beats it should last before the note or rest. It can also be a fraction and/or decimal number
 
 > 📖 **Example**\
-> `/tune tune:C' C' 1/2C' 0.5D' C' 1/2C' 1/2D' 1/2C' 1/2D' A'' F' C' C' 1/2C' 1/2D' C' 1/2C' 1/2D' 1/2C' 1/2D' A'' F' C' C' 1/2C' 1/2D' C' 1/2C' 1/2D' 1/2C' 1/2D' A'' F' C' C' 1/2C' 1/2D' C' As' D' F As' bpm:240` \
-> TODO Add file (This plays four bars of *Sunset of Seven Suns* by **Toby Fox**)
+> `/tune C' C' 1/2C' 0.5D' C' 1/2C' 1/2D' 1/2C' 1/2D' A'' F' C' C' 1/2C' 1/2D' C' 1/2C' 1/2D' 1/2C' 1/2D' A'' F' C' C' 1/2C' 1/2D' C' 1/2C' 1/2D' 1/2C' 1/2D' A'' F' C' C' 1/2C' 1/2D' C' As' D' F As' bpm:240` \
+> [Output](https://github.com/user-attachments/files/34208724/result.4.wav) (This plays four bars of *Sunset of Seven Suns* by **Toby Fox**)
 
 ## Polyphony
 To play multiple notes at the same time, you can use `|` to play whatever is before it and whatever is after it at the same time.
